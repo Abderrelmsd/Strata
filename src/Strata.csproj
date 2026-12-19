@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Strata</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Strata</PackageProjectUrl>
-    <PackageId>Strata</PackageId>
+    <PackageId>abderrelmsd.Strata</PackageId>
     <Description>Read/query layer over Cistern: a small query DSL translated for the backing store, filters, pagination, domain-blind.</Description>
     <PackageTags>dotnet;csharp;query;search;dsl;pagination</PackageTags>
     <RootNamespace>Strata</RootNamespace>
@@ -12,6 +12,6 @@
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
-    <PackageReference Include="Cistern" Version="0.1.0" />
+    <PackageReference Include="abderrelmsd.Cistern" Version="0.1.0" />
   </ItemGroup>
 </Project>
