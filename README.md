@@ -7,7 +7,7 @@ Strata is deliberately domain-blind. It knows collections, queries, filters and 
 ## Install
 
 ```bash
-dotnet add package abderrelmsd.Strata
+dotnet add package Abderrelmsd.Strata
 ```
 
 ## Quick start
