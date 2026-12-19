@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Strata</PackageProjectUrl>
     <PackageId>Strata</PackageId>
     <Description>Read/query layer over Cistern: a small query DSL translated for the backing store, filters, pagination, domain-blind.</Description>
+    <PackageTags>dotnet;csharp;query;search;dsl;pagination</PackageTags>
     <RootNamespace>Strata</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
